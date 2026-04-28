@@ -157,7 +157,9 @@ apply_institution_name_overrides <- function(df, overrides_path) {
 }
 
 sanitize_school_filename <- function(name) {
-  stringr::str_replace_all(name, "[[:space:]]+", "")
+  name |>
+    stringr::str_replace_all("\\.", "") |>
+    stringr::str_replace_all("[[:space:]]+", "")
 }
 
 clean_institution_names <- function(x) {

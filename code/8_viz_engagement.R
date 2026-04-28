@@ -7,6 +7,26 @@
 # =============================================================================
 library(tidyverse)
 
+sengage_total_raw_label <- "TOTAL (all classes)"
+sengage_total_label <- "TOTAL (all class years)"
+sengage_total_plot_label <- "Total\n (all class years)"
+sengage_note_text <- paste(
+  "Note: Engagement includes appointments with both professional staff and",
+  "peer advisors, program participation and event attendance."
+)
+
+normalize_sengage_total_label <- function(x) {
+  stringr::str_replace(x, stringr::fixed(sengage_total_raw_label), sengage_total_label)
+}
+
+normalize_sengage_type_label <- function(x) {
+  stringr::str_replace(
+    x,
+    stringr::fixed("Total % of class engaged"),
+    "Total % of students engaged"
+  )
+}
+
 
 ## See sengage-year-plot code chunk
 
@@ -23,6 +43,7 @@ sengage_year_data <- question_list$Q23 |>
     keyFunction('Q23',dim1)
   ) |>
   dplyr::select(!c(main:sub2,Question))  |>
+  dplyr::mutate(dim1 = normalize_sengage_total_label(dim1)) |>
   dplyr::mutate(across(`Undergraduate enrollment`:engage, as.numeric))
 
 
@@ -39,6 +60,10 @@ sengage_type_data <- question_list$Q23 |>
   dplyr::mutate(Question = paste(main,sub1,sub2, sep = "_")) |>
   dplyr::left_join(
     keyFunction('Q23',dim1,dim2)
+  ) |>
+  dplyr::mutate(
+    dim1 = normalize_sengage_total_label(dim1),
+    dim2 = normalize_sengage_type_label(dim2)
   )
 
 
@@ -67,11 +92,11 @@ appt_student_data <- question_list$Q22 |>
   )|>
   dplyr::mutate(Year = stringr::str_replace(Year, 
                                             "(?<![:blank:])Students", 
-                                            "Total (all classes)")) |>
+                                            "Total (all class years)")) |>
   dplyr::mutate(Year = stringr::str_remove(Year, "[:blank:]Students")) |>
   
   #filter out alum and total
-  dplyr::filter(Year != "Alumni" & Year != "Total (all classes)") |>
+  dplyr::filter(Year != "Alumni" & Year != "Total (all class years)") |>
   
   dplyr::mutate(Year = factor(Year, levels = c(
     "First-Year",
@@ -120,7 +145,7 @@ appt_alum_data <- question_list$Q22 |>
   
   dplyr::mutate(Year = stringr::str_replace(Year, 
                                             "(?<![:blank:])Students", 
-                                            "Total (all classes)")) |>
+                                            "Total (all class years)")) |>
   dplyr::mutate(Year = stringr::str_remove(Year, "[:blank:]Students")) |>
   
   dplyr::mutate(dim2 = stringr::str_to_title(
@@ -184,6 +209,26 @@ appt_fte_data <- question_list$Q22 |>
 
 #### Experiential Learning ####
 
+exper_learning_display_order <- c(
+  "Any Experiential Learning*",
+  "Mentored research experience",
+  "Internship**",
+  "Internship funded by your institution",
+  "Internship for academic credit"
+)
+
+normalize_exper_learning_label <- function(x) {
+  x |>
+    stringr::str_replace(
+      "ANY[:blank:].+$",
+      "Any Experiential Learning*"
+    ) |>
+    stringr::str_replace(
+      "Internship \\(.+",
+      "Internship**"
+    )
+}
+
 exper_learning_data <- question_list$Q24 |>
   tidyr::pivot_longer(
     cols = !(1:2),
@@ -196,8 +241,5 @@ exper_learning_data <- question_list$Q24 |>
   ) |>
   dplyr::select(`Institution Name`,dim1,exper) |>
   dplyr::mutate(exper = as.numeric(exper)) |>
-  
-  dplyr::mutate(dim1 = stringr::str_replace(dim1,
-                                            "ANY[:blank:].+$",
-                                            "Any Experiential Learning*"))
-
+  dplyr::mutate(dim1 = normalize_exper_learning_label(dim1)) |>
+  dplyr::filter(dim1 %in% exper_learning_display_order)

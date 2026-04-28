@@ -80,9 +80,9 @@ matrixPlot <- function(data, breaks = NULL, college, title=NULL, font = "Source 
                                  mapping = ggplot2::aes(label = `Institution Name`),
                                  nudge_y = max(data['n'])/2,
                                  nudge_x = -5,
-                                 size = 5,
+                                 size = 6,
                                  colour = "black",
-                                 family = "Source Sans Pro")
+                                 family = font)
     )
 
     
@@ -319,7 +319,6 @@ serviceCustom <- function(q,dim, college = "") {
   
   return(tbl)
 }
-
 
 
 

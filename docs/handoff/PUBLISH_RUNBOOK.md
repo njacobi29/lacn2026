@@ -2,6 +2,10 @@
 
 Use this runbook to publish your fork's GitHub Pages site after a successful cycle build.
 
+GitHub Pages serves the generated site from `docs/`. The source files that create
+those pages live outside `docs/` too, so a release commit should include both the
+rendered HTML outputs and any changed pipeline/template files.
+
 ## 1) Remote Strategy (Fork-Friendly)
 Expected remotes:
 - `origin`: your fork
@@ -22,10 +26,16 @@ git remote add upstream <UPSTREAM_REPO_URL>
 ## 2) Sync Branch Before Release
 
 ```bash
-git fetch upstream
 git checkout main
-git pull --ff-only upstream main
 git pull --ff-only origin main
+```
+
+If this repository has an `upstream` remote and you need to sync from the original
+project repository before publishing, run this first:
+
+```bash
+git fetch upstream
+git pull --ff-only upstream main
 ```
 
 ## 3) Generate Release Artifacts
@@ -56,10 +66,17 @@ ls docs/custom/*.html >/dev/null
 ## 5) Commit and Push
 
 ```bash
-git add config/cycles.csv data/ README.md docs/handoff/ docs/index.html docs/GeneralReport.html docs/custom/
+git status --short
+git add code/ config/cycles.csv data/ README.md index.Rmd _site.yml \
+  docs/GeneralReport.Rmd docs/custom_template.Rmd docs/handoff/ \
+  docs/index.html docs/GeneralReport.html docs/custom/ lacn.RData
+git status --short
 git commit -m "Cycle YY: regenerate reports and validations"
 git push origin main
 ```
+
+Do not stage local system files such as `.DS_Store`. If `git status --short` shows
+unexpected files, inspect them before committing.
 
 If your workflow requires PRs, push a feature branch and open PR to `main`.
 

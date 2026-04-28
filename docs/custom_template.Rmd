@@ -149,8 +149,26 @@ plot_reporting <- reporting_data |>
     fill_color = dplyr::if_else(your_school, "#217DBB", "#7CBCE8")
   )
 
+plot_levels <- plot_reporting |>
+  dplyr::arrange(freq) |>
+  dplyr::pull(reporting_option)
+
+plot_reporting <- plot_reporting |>
+  dplyr::mutate(
+    reporting_option = factor(reporting_option, levels = plot_levels)
+  )
+
+highlight_reporting <- plot_reporting |>
+  dplyr::filter(your_school) |>
+  dplyr::mutate(
+    row_id = as.numeric(reporting_option),
+    label_row = dplyr::if_else(row_id < length(plot_levels), row_id + 0.38, row_id - 0.38),
+    line_start = pmin(freq + 0.10, 0.82),
+    label_freq = pmin(freq + 0.20, 0.9)
+  )
+
 plot_reporting |>
-  ggplot(aes(reorder(reporting_option, freq), freq, fill = fill_color)) +
+  ggplot(aes(reporting_option, freq, fill = fill_color)) +
   geom_hline(yintercept = seq(0, 1, by = 0.2), colour = "grey") +
   geom_col(width = 0.6) +
   scale_fill_identity() +
@@ -160,7 +178,7 @@ plot_reporting |>
     breaks = seq(0, 1, by = 0.2),
     labels = scales::percent_format(accuracy = 1)
   ) +
-  coord_flip() +
+  coord_flip(clip = "off") +
   labs(
     title = NULL,
     x = NULL,
@@ -173,7 +191,7 @@ plot_reporting |>
     axis.text.x = element_text(size = 13, family = params$plotfont),
     axis.title.y = element_text(size = 18, family = params$plotfont),
     text = element_text(size = 18, family = params$plotfont),
-    plot.margin = margin(10, 40, 10, 10)
+    plot.margin = margin(10, 70, 10, 10)
   ) +
   geom_text(
     aes(label = scales::percent(freq, accuracy = 0.1)),
@@ -181,23 +199,45 @@ plot_reporting |>
     size = 4.5,
     family = params$plotfont
   ) +
-  geom_point(
-    data = dplyr::filter(plot_reporting, your_school),
-    aes(y = freq),
-    shape = 21,
-    fill = "black",
-    colour = "white",
-    size = 4
+  geom_segment(
+    data = highlight_reporting,
+    aes(
+      x = row_id,
+      xend = label_row,
+      y = line_start,
+      yend = line_start
+    ),
+    inherit.aes = FALSE,
+    colour = "black",
+    linewidth = 0.4
   ) +
-  ggrepel::geom_text_repel(
-    data = dplyr::filter(plot_reporting, your_school),
-    aes(label = "Your School"),
-    size = 4,
-    nudge_x = 0.35,
-    nudge_y = 0.04,
-    min.segment.length = 0,
-    segment.color = "black",
-    family = params$plotfont
+  geom_segment(
+    data = highlight_reporting,
+    aes(
+      x = label_row,
+      xend = label_row,
+      y = line_start,
+      yend = label_freq - 0.02
+    ),
+    inherit.aes = FALSE,
+    colour = "black",
+    linewidth = 0.4
+  ) +
+  geom_label(
+    data = highlight_reporting,
+    aes(
+      x = label_row,
+      y = label_freq,
+      label = "Your School"
+    ),
+    inherit.aes = FALSE,
+    size = 5,
+    family = params$plotfont,
+    fill = "white",
+    colour = "black",
+    label.size = 0,
+    label.padding = grid::unit(0.12, "lines"),
+    hjust = 0
   )
 
 ```
@@ -227,7 +267,15 @@ plot_reporting |>
            lineheight = 0.9,
            font = params$plotfont,
            college = params$college,
-           angle = 0)+ 
+           angle = 0)+
+    theme(
+      axis.text.y = element_text(
+        size = 16,
+        family = params$plotfont,
+        lineheight = 0.95,
+        colour = "black"
+      )
+    ) +
     geom_text(aes(label = paste0(round((n/sum(steps_data$n)*100), 1), "%")),             
             hjust = -0.5,
             size = 5, 
@@ -525,18 +573,11 @@ tableViz(data = student_para_data,'n', college = params$college)
   <div class="col-sm-7">
 
 ```{r ss-ratio-plot}
-# Filter out the max outlier for readability and note it in the caption.
-ss_max_val <- max(student_stustaff_ratio$n)
-student_stustaff_ratio %>%
-  filter(n != ss_max_val) |>
-matrixPlot(breaks = c(0,250,500,750),
+matrixPlot(student_stustaff_ratio,
+           breaks = c(0,250,500,750),
            font = params$plotfont,
            size = 16,
-           college = params$college)+ 
-  labs(caption = paste0("* The max value (", round(ss_max_val), ") is not represented in the bar chart."))+ 
-  theme(
-    plot.caption = element_text(size = 11, lineheight = 1.2) 
-  )
+           college = params$college)
 
 ```
 
@@ -1940,7 +1981,8 @@ mutated_rel_activities <- relations_activities |>
   ) |>
     pivot_longer(cols = c(`On Campus`, Virtual), 
                names_to = "Mode",
-               values_to = "Count") 
+               values_to = "Count") |>
+  mutate(Mode = dplyr::recode(Mode, `On Campus` = "In-person"))
 
 mutated_rel_activities|>
   ggplot(aes(
@@ -1952,7 +1994,7 @@ mutated_rel_activities|>
   ggrepel::geom_text_repel(
     data = subset(
       mutated_rel_activities,
-      `Institution Name` == params$college & Mode == "On Campus"
+      `Institution Name` == params$college & Mode == "In-person"
       ),
     aes(
       label=`Institution Name`
@@ -1960,12 +2002,12 @@ mutated_rel_activities|>
     nudge_y=2,
     nudge_x = -3,
     color = "black",
-    size = 10,
+    size = 5,
     family = params$plotfont
   )+
   ggplot2::scale_fill_manual(
     values=c(
-             `On Campus` = "#6AD4BF",
+             `In-person` = "#6AD4BF",
               Virtual = "#F7BF66"))+
   
   ggplot2::labs(
@@ -2011,8 +2053,7 @@ tableViz(
 
 *Includes in-person, phone, and video chat; excludes email consultations*
 
-a) Appointments by Institution 
-b) Appointments by Class Year
+#### Appointments by Institution
 
 <div class="row">
 
@@ -2051,14 +2092,6 @@ appt_student_data |>
   ggplot2::labs(
     y = "Total",
     x = NULL)+
-  
-  annotate("text",
-           x = 5,
-           y = 3500,
-           label = "a)",
-           size = 6,
-           family = params$plotfont)+
-  
 
   ggplot2::theme(
     text = ggplot2::element_text(size = 14,
@@ -2088,6 +2121,8 @@ appt_student_data |>
   </div>
   
 </div>
+
+#### Appointments by Class Year
 
 <div class="row">
 
@@ -2132,14 +2167,6 @@ appt_student_data |>
   ggplot2::labs(
     y = "Total",
     x = NULL)+
-  
-    annotate("text",
-           x = 0.7,
-           y = 1750,
-           label = "b)",
-           size = 5,
-           family = params$plotfont)+
-  
 
   ggplot2::theme(
     text = ggplot2::element_text(size = 16, 
@@ -2302,7 +2329,13 @@ sengage_year_data |>
                    Max = max(engage, na.rm = TRUE),
                    `Your School` = mean(engage[`Institution Name`==params$college])
                    ) |>
-  dplyr::mutate(dim1 = stringr::str_replace(dim1, regex("TOTAL"),"Total\n")) |>
+  dplyr::mutate(
+    dim1 = stringr::str_replace(
+      dim1,
+      stringr::fixed(sengage_total_label),
+      sengage_total_plot_label
+    )
+  ) |>
   tidyr::pivot_longer(
     cols = !dim1,
     names_to = "measure",
@@ -2314,7 +2347,7 @@ sengage_year_data |>
     "Sophomore",
     "Junior",
     "Senior",
-    "Total\n (all classes)"))
+    sengage_total_plot_label))
   ) |>
   
   mutate(measure = factor(measure, levels = c("Mean","Median","Max", "Your School"))) |>
@@ -2359,7 +2392,7 @@ sengage_year_data |>
   
 `r nTab(question_list$Q23$Q23_5_4)`
 
-\n \n Note: Engagement \n includes appointments \n w/ professional staff \n and peer advisors and \n programs and events
+`r sengage_note_text`
 
   </div>
   
@@ -2382,13 +2415,13 @@ sengage_type_data |>
   dplyr::select(!c(main:sub2,Question))  |>
   dplyr::mutate(across(`Undergraduate enrollment`:engage, as.numeric)) |> 
   
-  dplyr::filter(dim1 == "TOTAL (all classes)") |>
+  dplyr::filter(dim1 == sengage_total_label) |>
   
   dplyr::group_by(dim2) |> 
   dplyr::summarise(Mean = mean(engage, na.rm = TRUE), 
                    Median = median(engage, na.rm = TRUE),
                    Max = max(engage, na.rm = TRUE),
-                   `Your School` = mean(engage[`Institution Name`== params$college & dim1 == "TOTAL (all classes)"], na.rm = TRUE)
+                   `Your School` = mean(engage[`Institution Name`== params$college & dim1 == sengage_total_label], na.rm = TRUE)
   ) |>
   tidyr::pivot_longer(
     cols = !dim2,
@@ -2474,15 +2507,12 @@ sengage_tab_data <- sengage_type_data |>
 
 ```{r exper-learning-plot, fig.height=9}
 exper_learning_data |>
-  
-  dplyr::mutate(dim1 = stringr::str_replace(dim1,
-                                           "Internship \\(.+",
-                                           "Internship**")) |>
   dplyr::group_by(dim1) |>
   dplyr::summarise(Mean = mean(exper, na.rm = TRUE), 
                    Median = median(exper, na.rm = TRUE),
                    Max = max(exper, na.rm = TRUE),
-                   `Your School` = mean(exper[`Institution Name`==params$college], na.rm = TRUE)
+                   `Your School` = mean(exper[`Institution Name`==params$college], na.rm = TRUE),
+                   .groups = "drop"
   ) |>
   
   tidyr::pivot_longer(
@@ -2492,7 +2522,7 @@ exper_learning_data |>
   ) |>
   
   mutate(measure = factor(measure, levels = c('Mean','Median','Max','Your School'))) |>
-  dplyr::mutate(dim1 = forcats::fct_reorder(dim1, exper, .fun = max, .desc = TRUE)) |>
+  dplyr::mutate(dim1 = factor(dim1, levels = exper_learning_display_order)) |>
   
   ggplot2::ggplot(ggplot2::aes(dim1, exper, fill = measure))+
   
@@ -2511,6 +2541,7 @@ exper_learning_data |>
     position = ggplot2::position_dodge(width = 0.8)
   )+
   ggplot2::scale_x_discrete(
+    limits = rev(exper_learning_display_order),
     labels = function(x) stringr::str_wrap(x, width = 32)
   )+
   ggplot2::coord_flip(clip = "off")+
@@ -2551,18 +2582,12 @@ exper_learning_data |>
 ```{r exper-learning-table, echo=FALSE}
 
 exper_learning_data |>
-  mutate(dim1 = stringr::str_replace(dim1,
-                                           "Internship \\(.+",
-                                           "Internship**")) |>
   filter(!is.na(exper)) |>
   group_by(dim1)|>
-  summarise(count = n()) |>
-  
-  mutate(dim1 = stringr::str_remove_all(dim1,"\\(.+\\)"),
-         # dim1= stringr::str_remove_all(dim1, "\\*")
-         dim1 = fct_relevel(dim1, "Any Experiential Learning*", "Internship**", "Paid internship", "Mentored research experience", "Internship funded by your institution", "Internship for academic credit")
-         )|>
-  arrange(-count) |>
+  summarise(count = n(), .groups = "drop") |>
+  mutate(dim1 = factor(dim1, levels = exper_learning_display_order)) |>
+  arrange(dim1) |>
+  mutate(dim1 = as.character(dim1)) |>
   gt::gt() |>
   
     
@@ -2652,7 +2677,7 @@ total_budget |>
     panel.background = element_blank(),
     axis.ticks = element_blank(),
     axis.text.x = element_blank(),
-    legend.text = element_text(size = 11),
+    legend.text = element_text(size = 15),
     legend.title = element_blank(),
     legend.position = "top"
   )
@@ -2807,4 +2832,4 @@ gift_data |>
 
 <hr/>
 
-**Published `r format(Sys.Date(), "%B %Y")`, Data Analysis completed by St Olaf College**
+**Published `r format(Sys.Date(), "%B %Y")`, Data Analysis completed by St. Olaf College**

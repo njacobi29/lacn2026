@@ -15,7 +15,7 @@ report_contract <- ensure_report_contract(
   cycle_config = cycle_config
 )
 
-school <- "St Olaf College"
+school <- "St. Olaf College"
 custom_html <- file.path(cycle_config$custom_output_dir, paste0(sanitize_school_filename(school), ".html"))
 
 if (!file.exists(custom_html)) {

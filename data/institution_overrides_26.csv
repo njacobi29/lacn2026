@@ -1,2 +1,3 @@
 from_institution,to_institution,reason
 Brandeis College,Brandeis University,Normalize institution naming across cycles
+St Olaf College,St. Olaf College,Restore official punctuation in institution name

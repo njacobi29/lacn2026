@@ -1,0 +1,208 @@
+check_type,target,expected,passed,detail,status
+artifact_exists,GeneralReport.html,GeneralReport.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/GeneralReport.html,PASS
+artifact_exists,index.html,index.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/index.html,PASS
+custom_count,custom_html_count,39,TRUE,expected=39 actual=39,PASS
+index_cycle_label,docs/index.html,2025-2026,TRUE,Landing page should show the active cycle label.,PASS
+index_response_count,docs/index.html,39 completed responses,TRUE,Landing page should show the current completed-response count.,PASS
+custom_html_exists,Hope College,HopeCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/HopeCollege.html,PASS
+custom_html_exists,Washington and Lee University,WashingtonandLeeUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/WashingtonandLeeUniversity.html,PASS
+custom_html_exists,College of the Holy Cross,CollegeoftheHolyCross.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/CollegeoftheHolyCross.html,PASS
+custom_html_exists,Carleton College,CarletonCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/CarletonCollege.html,PASS
+custom_html_exists,Lawrence University,LawrenceUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/LawrenceUniversity.html,PASS
+custom_html_exists,Vassar College,VassarCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/VassarCollege.html,PASS
+custom_html_exists,Connecticut College,ConnecticutCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/ConnecticutCollege.html,PASS
+custom_html_exists,Brandeis University,BrandeisUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/BrandeisUniversity.html,PASS
+custom_html_exists,Haverford College,HaverfordCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/HaverfordCollege.html,PASS
+custom_html_exists,St Lawrence University,StLawrenceUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/StLawrenceUniversity.html,PASS
+custom_html_exists,The University of the South,TheUniversityoftheSouth.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/TheUniversityoftheSouth.html,PASS
+custom_html_exists,Wofford College,WoffordCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/WoffordCollege.html,PASS
+custom_html_exists,Centre College,CentreCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/CentreCollege.html,PASS
+custom_html_exists,Grinnell College,GrinnellCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/GrinnellCollege.html,PASS
+custom_html_exists,Pomona College,PomonaCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/PomonaCollege.html,PASS
+custom_html_exists,Williams College,WilliamsCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/WilliamsCollege.html,PASS
+custom_html_exists,Skidmore College,SkidmoreCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/SkidmoreCollege.html,PASS
+custom_html_exists,Oberlin College,OberlinCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/OberlinCollege.html,PASS
+custom_html_exists,Bowdoin College,BowdoinCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/BowdoinCollege.html,PASS
+custom_html_exists,Lewis & Clark College,Lewis&ClarkCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/Lewis&ClarkCollege.html,PASS
+custom_html_exists,Lafayette College,LafayetteCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/LafayetteCollege.html,PASS
+custom_html_exists,Dickinson College,DickinsonCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/DickinsonCollege.html,PASS
+custom_html_exists,Smith College,SmithCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/SmithCollege.html,PASS
+custom_html_exists,Middlebury College,MiddleburyCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/MiddleburyCollege.html,PASS
+custom_html_exists,Colgate University,ColgateUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/ColgateUniversity.html,PASS
+custom_html_exists,Furman University,FurmanUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/FurmanUniversity.html,PASS
+custom_html_exists,Colorado College,ColoradoCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/ColoradoCollege.html,PASS
+custom_html_exists,Macalester College,MacalesterCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/MacalesterCollege.html,PASS
+custom_html_exists,Mount Holyoke College,MountHolyokeCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/MountHolyokeCollege.html,PASS
+custom_html_exists,Hamilton College,HamiltonCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/HamiltonCollege.html,PASS
+custom_html_exists,Swarthmore College,SwarthmoreCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/SwarthmoreCollege.html,PASS
+custom_html_exists,Hartwick College,HartwickCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/HartwickCollege.html,PASS
+custom_html_exists,Wellesley College,WellesleyCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/WellesleyCollege.html,PASS
+custom_html_exists,St. Olaf College,StOlafCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/StOlafCollege.html,PASS
+custom_html_exists,Amherst College,AmherstCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/AmherstCollege.html,PASS
+custom_html_exists,Bryn Mawr College,BrynMawrCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/BrynMawrCollege.html,PASS
+custom_html_exists,Wesleyan University,WesleyanUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/WesleyanUniversity.html,PASS
+custom_html_exists,Hobart William Smith Colleges,HobartWilliamSmithColleges.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/HobartWilliamSmithColleges.html,PASS
+custom_html_exists,Davidson College,DavidsonCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/DavidsonCollege.html,PASS
+stale_custom_html,docs/custom,none,TRUE,No stale custom HTML files found.,PASS
+custom_enrollment_value,Hope College,"3,368",TRUE,"Expected enrollment value 3,368 in custom HTML.",PASS
+custom_enrollment_value,Washington and Lee University,"1,898",TRUE,"Expected enrollment value 1,898 in custom HTML.",PASS
+custom_enrollment_value,College of the Holy Cross,"3,035",TRUE,"Expected enrollment value 3,035 in custom HTML.",PASS
+custom_enrollment_value,Carleton College,"2,069",TRUE,"Expected enrollment value 2,069 in custom HTML.",PASS
+custom_enrollment_value,Lawrence University,"1,410",TRUE,"Expected enrollment value 1,410 in custom HTML.",PASS
+custom_enrollment_value,Vassar College,"2,456",TRUE,"Expected enrollment value 2,456 in custom HTML.",PASS
+custom_enrollment_value,Connecticut College,"1,995",TRUE,"Expected enrollment value 1,995 in custom HTML.",PASS
+custom_enrollment_value,Brandeis University,"3,675",TRUE,"Expected enrollment value 3,675 in custom HTML.",PASS
+custom_enrollment_value,Haverford College,"1,424",TRUE,"Expected enrollment value 1,424 in custom HTML.",PASS
+custom_enrollment_value,St Lawrence University,"2,060",TRUE,"Expected enrollment value 2,060 in custom HTML.",PASS
+custom_enrollment_value,The University of the South,"1,615",TRUE,"Expected enrollment value 1,615 in custom HTML.",PASS
+custom_enrollment_value,Wofford College,"1,873",TRUE,"Expected enrollment value 1,873 in custom HTML.",PASS
+custom_enrollment_value,Centre College,"1,356",TRUE,"Expected enrollment value 1,356 in custom HTML.",PASS
+custom_enrollment_value,Grinnell College,"1,775",TRUE,"Expected enrollment value 1,775 in custom HTML.",PASS
+custom_enrollment_value,Pomona College,"1,664",TRUE,"Expected enrollment value 1,664 in custom HTML.",PASS
+custom_enrollment_value,Williams College,"2,112",TRUE,"Expected enrollment value 2,112 in custom HTML.",PASS
+custom_enrollment_value,Skidmore College,"2,776",TRUE,"Expected enrollment value 2,776 in custom HTML.",PASS
+custom_enrollment_value,Oberlin College,"2,966",TRUE,"Expected enrollment value 2,966 in custom HTML.",PASS
+custom_enrollment_value,Bowdoin College,"1,850",TRUE,"Expected enrollment value 1,850 in custom HTML.",PASS
+custom_enrollment_value,Lewis & Clark College,"2,194",TRUE,"Expected enrollment value 2,194 in custom HTML.",PASS
+custom_enrollment_value,Lafayette College,"2,764",TRUE,"Expected enrollment value 2,764 in custom HTML.",PASS
+custom_enrollment_value,Dickinson College,"2,204",TRUE,"Expected enrollment value 2,204 in custom HTML.",PASS
+custom_enrollment_value,Smith College,"2,506",TRUE,"Expected enrollment value 2,506 in custom HTML.",PASS
+custom_enrollment_value,Middlebury College,"2,800",TRUE,"Expected enrollment value 2,800 in custom HTML.",PASS
+custom_enrollment_value,Colgate University,"3,131",TRUE,"Expected enrollment value 3,131 in custom HTML.",PASS
+custom_enrollment_value,Furman University,"2,327",TRUE,"Expected enrollment value 2,327 in custom HTML.",PASS
+custom_enrollment_value,Colorado College,"2,145",TRUE,"Expected enrollment value 2,145 in custom HTML.",PASS
+custom_enrollment_value,Macalester College,"2,142",TRUE,"Expected enrollment value 2,142 in custom HTML.",PASS
+custom_enrollment_value,Mount Holyoke College,"2,209",TRUE,"Expected enrollment value 2,209 in custom HTML.",PASS
+custom_enrollment_value,Hamilton College,"2,048",TRUE,"Expected enrollment value 2,048 in custom HTML.",PASS
+custom_enrollment_value,Swarthmore College,"1,644",TRUE,"Expected enrollment value 1,644 in custom HTML.",PASS
+custom_enrollment_value,Hartwick College,"1,112",TRUE,"Expected enrollment value 1,112 in custom HTML.",PASS
+custom_enrollment_value,Wellesley College,"2,418",TRUE,"Expected enrollment value 2,418 in custom HTML.",PASS
+custom_enrollment_value,St. Olaf College,"3,074",TRUE,"Expected enrollment value 3,074 in custom HTML.",PASS
+custom_enrollment_value,Amherst College,"1,910",TRUE,"Expected enrollment value 1,910 in custom HTML.",PASS
+custom_enrollment_value,Bryn Mawr College,0,TRUE,Expected enrollment value 0 in custom HTML.,PASS
+custom_enrollment_value,Wesleyan University,"3,066",TRUE,"Expected enrollment value 3,066 in custom HTML.",PASS
+custom_enrollment_value,Hobart William Smith Colleges,"1,618",TRUE,"Expected enrollment value 1,618 in custom HTML.",PASS
+custom_enrollment_value,Davidson College,"1,904",TRUE,"Expected enrollment value 1,904 in custom HTML.",PASS
+custom_total_funding_value,Hope College,"110,000",TRUE,"Expected total funding value 110,000 in custom HTML.",PASS
+custom_total_funding_value,Washington and Lee University,"280,386",TRUE,"Expected total funding value 280,386 in custom HTML.",PASS
+custom_total_funding_value,College of the Holy Cross,"1,268,794",TRUE,"Expected total funding value 1,268,794 in custom HTML.",PASS
+custom_total_funding_value,Carleton College,"1,585,278",TRUE,"Expected total funding value 1,585,278 in custom HTML.",PASS
+custom_total_funding_value,Lawrence University,"301,060",TRUE,"Expected total funding value 301,060 in custom HTML.",PASS
+custom_total_funding_value,Vassar College,"914,375",TRUE,"Expected total funding value 914,375 in custom HTML.",PASS
+custom_total_funding_value,Connecticut College,"1,273,200",TRUE,"Expected total funding value 1,273,200 in custom HTML.",PASS
+custom_total_funding_value,Brandeis University,"267,170",TRUE,"Expected total funding value 267,170 in custom HTML.",PASS
+custom_total_funding_value,Haverford College,"816,975",TRUE,"Expected total funding value 816,975 in custom HTML.",PASS
+custom_total_funding_value,St Lawrence University,"557,426",TRUE,"Expected total funding value 557,426 in custom HTML.",PASS
+custom_total_funding_value,The University of the South,"1,187,827",TRUE,"Expected total funding value 1,187,827 in custom HTML.",PASS
+custom_total_funding_value,Wofford College,"387,000",TRUE,"Expected total funding value 387,000 in custom HTML.",PASS
+custom_total_funding_value,Centre College,"231,095",TRUE,"Expected total funding value 231,095 in custom HTML.",PASS
+custom_total_funding_value,Grinnell College,"854,440",TRUE,"Expected total funding value 854,440 in custom HTML.",PASS
+custom_total_funding_value,Pomona College,"744,350",TRUE,"Expected total funding value 744,350 in custom HTML.",PASS
+custom_total_funding_value,Williams College,"1,498,141",TRUE,"Expected total funding value 1,498,141 in custom HTML.",PASS
+custom_total_funding_value,Skidmore College,"643,409",TRUE,"Expected total funding value 643,409 in custom HTML.",PASS
+custom_total_funding_value,Oberlin College,0,TRUE,Expected total funding value 0 in custom HTML.,PASS
+custom_total_funding_value,Bowdoin College,"1,657,500",TRUE,"Expected total funding value 1,657,500 in custom HTML.",PASS
+custom_total_funding_value,Lewis & Clark College,0,TRUE,Expected total funding value 0 in custom HTML.,PASS
+custom_total_funding_value,Lafayette College,"463,429",TRUE,"Expected total funding value 463,429 in custom HTML.",PASS
+custom_total_funding_value,Dickinson College,0,TRUE,Expected total funding value 0 in custom HTML.,PASS
+custom_total_funding_value,Smith College,"1,907,268",TRUE,"Expected total funding value 1,907,268 in custom HTML.",PASS
+custom_total_funding_value,Middlebury College,"1,375,905",TRUE,"Expected total funding value 1,375,905 in custom HTML.",PASS
+custom_total_funding_value,Colgate University,"1,543,760",TRUE,"Expected total funding value 1,543,760 in custom HTML.",PASS
+custom_total_funding_value,Furman University,"183,125",TRUE,"Expected total funding value 183,125 in custom HTML.",PASS
+custom_total_funding_value,Colorado College,0,TRUE,Expected total funding value 0 in custom HTML.,PASS
+custom_total_funding_value,Macalester College,"341,500",TRUE,"Expected total funding value 341,500 in custom HTML.",PASS
+custom_total_funding_value,Mount Holyoke College,"172,000",TRUE,"Expected total funding value 172,000 in custom HTML.",PASS
+custom_total_funding_value,Hamilton College,"697,295",TRUE,"Expected total funding value 697,295 in custom HTML.",PASS
+custom_total_funding_value,Swarthmore College,"369,532",TRUE,"Expected total funding value 369,532 in custom HTML.",PASS
+custom_total_funding_value,Hartwick College,"42,000",TRUE,"Expected total funding value 42,000 in custom HTML.",PASS
+custom_total_funding_value,Wellesley College,"2,900,000",TRUE,"Expected total funding value 2,900,000 in custom HTML.",PASS
+custom_total_funding_value,St. Olaf College,"1,406,105",TRUE,"Expected total funding value 1,406,105 in custom HTML.",PASS
+custom_total_funding_value,Amherst College,"4,045,592",TRUE,"Expected total funding value 4,045,592 in custom HTML.",PASS
+custom_total_funding_value,Bryn Mawr College,"965,275",TRUE,"Expected total funding value 965,275 in custom HTML.",PASS
+custom_total_funding_value,Wesleyan University,"1,159,481",TRUE,"Expected total funding value 1,159,481 in custom HTML.",PASS
+custom_total_funding_value,Hobart William Smith Colleges,"200,026",TRUE,"Expected total funding value 200,026 in custom HTML.",PASS
+custom_total_funding_value,Davidson College,"325,605",TRUE,"Expected total funding value 325,605 in custom HTML.",PASS
+report_contract,grad_services_available,Q14,TRUE,Do you provide services to graduate students?,PASS
+report_contract,grad_services_scope,Q15,TRUE,Please identify those services offered to graduate students. - Selected Choice - Career counseling/advising,PASS
+report_contract,alumni_services_available,Q16,TRUE,Do you provide services to alumni?,PASS
+report_contract,alumni_services_scope,Q17,TRUE,"If so, please identify the scope of services offered to alumni.",PASS
+availability_note_general,graduate_services,7 of 39 institutions report offering graduate-student services.,TRUE,General report should contain the contract-backed graduate-services summary.,PASS
+availability_note_general,alumni_services,38 of 39 institutions report offering alumni services.,TRUE,General report should contain the contract-backed alumni-services summary.,PASS
+availability_note_custom,Hope College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Washington and Lee University,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,College of the Holy Cross,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Carleton College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Lawrence University,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Vassar College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Connecticut College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Brandeis University,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Haverford College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,St Lawrence University,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,The University of the South,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Wofford College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Centre College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Grinnell College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Pomona College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Williams College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Skidmore College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Oberlin College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Bowdoin College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Lewis & Clark College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Lafayette College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Dickinson College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Smith College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Middlebury College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Colgate University,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Furman University,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Colorado College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Macalester College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Mount Holyoke College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Hamilton College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Swarthmore College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Hartwick College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Wellesley College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,St. Olaf College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Amherst College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Bryn Mawr College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Wesleyan University,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Hobart William Smith Colleges,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Davidson College,7 of 39 institutions report offering graduate-student services.,TRUE,Custom report should contain the graduate-services summary.,PASS
+availability_note_custom,Hope College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Washington and Lee University,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,College of the Holy Cross,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Carleton College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Lawrence University,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Vassar College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Connecticut College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Brandeis University,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Haverford College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,St Lawrence University,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,The University of the South,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Wofford College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Centre College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Grinnell College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Pomona College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Williams College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Skidmore College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Oberlin College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Bowdoin College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Lewis & Clark College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Lafayette College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Dickinson College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Smith College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Middlebury College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Colgate University,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Furman University,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Colorado College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Macalester College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Mount Holyoke College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Hamilton College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Swarthmore College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Hartwick College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Wellesley College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,St. Olaf College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Amherst College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Bryn Mawr College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Wesleyan University,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Hobart William Smith Colleges,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
+availability_note_custom,Davidson College,38 of 39 institutions report offering alumni services.,TRUE,Custom report should contain the alumni-services summary.,PASS
