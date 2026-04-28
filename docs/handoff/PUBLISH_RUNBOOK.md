@@ -39,7 +39,7 @@ git pull --ff-only upstream main
 ```
 
 ## 3) Generate Release Artifacts
-From `lacn2025/`:
+From `lacn2026/`:
 
 ```bash
 Rscript code/run_cycle.R --cycle=YY

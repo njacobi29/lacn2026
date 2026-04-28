@@ -87,7 +87,7 @@ export LACN_PUBLICATION_LABEL="March 2027"
 
 ## 6) Run New-Cycle Build
 
-From `lacn2025/`:
+From `lacn2026/`:
 
 ```bash
 Rscript code/run_cycle.R --cycle=YY

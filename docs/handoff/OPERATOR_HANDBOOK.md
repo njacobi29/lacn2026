@@ -17,7 +17,7 @@ Core rule: the pipeline runs **local-only**. No Google Sheets dependency is requ
 
 ## 2) Stage New-Cycle Files
 
-From repository root `lacn2025/`:
+From repository root `lacn2026/`:
 
 Place raw CSV in `data/` using the naming convention:
 ```

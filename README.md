@@ -32,7 +32,7 @@ After the pipeline completes:
 ## Project Structure
 
 ```
-lacn2025/
+lacn2026/
 ├── config/
 │   └── cycles.csv              ← Cycle registry (file paths, labels)
 ├── code/
