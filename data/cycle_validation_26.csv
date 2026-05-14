@@ -1,48 +1,48 @@
 check_type,target,expected,passed,detail,status
-artifact_exists,GeneralReport.html,GeneralReport.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/GeneralReport.html,PASS
-artifact_exists,index.html,index.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/index.html,PASS
+artifact_exists,GeneralReport.html,GeneralReport.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/GeneralReport.html,PASS
+artifact_exists,index.html,index.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/index.html,PASS
 custom_count,custom_html_count,39,TRUE,expected=39 actual=39,PASS
-index_cycle_label,docs/index.html,2025-2026,TRUE,Landing page should show the active cycle label.,PASS
+index_cycle_label,docs/index.html,2024-2025,TRUE,Landing page should show the active cycle label.,PASS
 index_response_count,docs/index.html,39 completed responses,TRUE,Landing page should show the current completed-response count.,PASS
-custom_html_exists,Hope College,HopeCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/HopeCollege.html,PASS
-custom_html_exists,Washington and Lee University,WashingtonandLeeUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/WashingtonandLeeUniversity.html,PASS
-custom_html_exists,College of the Holy Cross,CollegeoftheHolyCross.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/CollegeoftheHolyCross.html,PASS
-custom_html_exists,Carleton College,CarletonCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/CarletonCollege.html,PASS
-custom_html_exists,Lawrence University,LawrenceUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/LawrenceUniversity.html,PASS
-custom_html_exists,Vassar College,VassarCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/VassarCollege.html,PASS
-custom_html_exists,Connecticut College,ConnecticutCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/ConnecticutCollege.html,PASS
-custom_html_exists,Brandeis University,BrandeisUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/BrandeisUniversity.html,PASS
-custom_html_exists,Haverford College,HaverfordCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/HaverfordCollege.html,PASS
-custom_html_exists,St Lawrence University,StLawrenceUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/StLawrenceUniversity.html,PASS
-custom_html_exists,The University of the South,TheUniversityoftheSouth.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/TheUniversityoftheSouth.html,PASS
-custom_html_exists,Wofford College,WoffordCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/WoffordCollege.html,PASS
-custom_html_exists,Centre College,CentreCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/CentreCollege.html,PASS
-custom_html_exists,Grinnell College,GrinnellCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/GrinnellCollege.html,PASS
-custom_html_exists,Pomona College,PomonaCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/PomonaCollege.html,PASS
-custom_html_exists,Williams College,WilliamsCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/WilliamsCollege.html,PASS
-custom_html_exists,Skidmore College,SkidmoreCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/SkidmoreCollege.html,PASS
-custom_html_exists,Oberlin College,OberlinCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/OberlinCollege.html,PASS
-custom_html_exists,Bowdoin College,BowdoinCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/BowdoinCollege.html,PASS
-custom_html_exists,Lewis & Clark College,Lewis&ClarkCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/Lewis&ClarkCollege.html,PASS
-custom_html_exists,Lafayette College,LafayetteCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/LafayetteCollege.html,PASS
-custom_html_exists,Dickinson College,DickinsonCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/DickinsonCollege.html,PASS
-custom_html_exists,Smith College,SmithCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/SmithCollege.html,PASS
-custom_html_exists,Middlebury College,MiddleburyCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/MiddleburyCollege.html,PASS
-custom_html_exists,Colgate University,ColgateUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/ColgateUniversity.html,PASS
-custom_html_exists,Furman University,FurmanUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/FurmanUniversity.html,PASS
-custom_html_exists,Colorado College,ColoradoCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/ColoradoCollege.html,PASS
-custom_html_exists,Macalester College,MacalesterCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/MacalesterCollege.html,PASS
-custom_html_exists,Mount Holyoke College,MountHolyokeCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/MountHolyokeCollege.html,PASS
-custom_html_exists,Hamilton College,HamiltonCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/HamiltonCollege.html,PASS
-custom_html_exists,Swarthmore College,SwarthmoreCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/SwarthmoreCollege.html,PASS
-custom_html_exists,Hartwick College,HartwickCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/HartwickCollege.html,PASS
-custom_html_exists,Wellesley College,WellesleyCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/WellesleyCollege.html,PASS
-custom_html_exists,St. Olaf College,StOlafCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/StOlafCollege.html,PASS
-custom_html_exists,Amherst College,AmherstCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/AmherstCollege.html,PASS
-custom_html_exists,Bryn Mawr College,BrynMawrCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/BrynMawrCollege.html,PASS
-custom_html_exists,Wesleyan University,WesleyanUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/WesleyanUniversity.html,PASS
-custom_html_exists,Hobart William Smith Colleges,HobartWilliamSmithColleges.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/HobartWilliamSmithColleges.html,PASS
-custom_html_exists,Davidson College,DavidsonCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2025/docs/custom/DavidsonCollege.html,PASS
+custom_html_exists,Hope College,HopeCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/HopeCollege.html,PASS
+custom_html_exists,Washington and Lee University,WashingtonandLeeUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/WashingtonandLeeUniversity.html,PASS
+custom_html_exists,College of the Holy Cross,CollegeoftheHolyCross.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/CollegeoftheHolyCross.html,PASS
+custom_html_exists,Carleton College,CarletonCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/CarletonCollege.html,PASS
+custom_html_exists,Lawrence University,LawrenceUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/LawrenceUniversity.html,PASS
+custom_html_exists,Vassar College,VassarCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/VassarCollege.html,PASS
+custom_html_exists,Connecticut College,ConnecticutCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/ConnecticutCollege.html,PASS
+custom_html_exists,Brandeis University,BrandeisUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/BrandeisUniversity.html,PASS
+custom_html_exists,Haverford College,HaverfordCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/HaverfordCollege.html,PASS
+custom_html_exists,St Lawrence University,StLawrenceUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/StLawrenceUniversity.html,PASS
+custom_html_exists,The University of the South,TheUniversityoftheSouth.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/TheUniversityoftheSouth.html,PASS
+custom_html_exists,Wofford College,WoffordCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/WoffordCollege.html,PASS
+custom_html_exists,Centre College,CentreCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/CentreCollege.html,PASS
+custom_html_exists,Grinnell College,GrinnellCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/GrinnellCollege.html,PASS
+custom_html_exists,Pomona College,PomonaCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/PomonaCollege.html,PASS
+custom_html_exists,Williams College,WilliamsCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/WilliamsCollege.html,PASS
+custom_html_exists,Skidmore College,SkidmoreCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/SkidmoreCollege.html,PASS
+custom_html_exists,Oberlin College,OberlinCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/OberlinCollege.html,PASS
+custom_html_exists,Bowdoin College,BowdoinCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/BowdoinCollege.html,PASS
+custom_html_exists,Lewis & Clark College,Lewis&ClarkCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/Lewis&ClarkCollege.html,PASS
+custom_html_exists,Lafayette College,LafayetteCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/LafayetteCollege.html,PASS
+custom_html_exists,Dickinson College,DickinsonCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/DickinsonCollege.html,PASS
+custom_html_exists,Smith College,SmithCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/SmithCollege.html,PASS
+custom_html_exists,Middlebury College,MiddleburyCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/MiddleburyCollege.html,PASS
+custom_html_exists,Colgate University,ColgateUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/ColgateUniversity.html,PASS
+custom_html_exists,Furman University,FurmanUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/FurmanUniversity.html,PASS
+custom_html_exists,Colorado College,ColoradoCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/ColoradoCollege.html,PASS
+custom_html_exists,Macalester College,MacalesterCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/MacalesterCollege.html,PASS
+custom_html_exists,Mount Holyoke College,MountHolyokeCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/MountHolyokeCollege.html,PASS
+custom_html_exists,Hamilton College,HamiltonCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/HamiltonCollege.html,PASS
+custom_html_exists,Swarthmore College,SwarthmoreCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/SwarthmoreCollege.html,PASS
+custom_html_exists,Hartwick College,HartwickCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/HartwickCollege.html,PASS
+custom_html_exists,Wellesley College,WellesleyCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/WellesleyCollege.html,PASS
+custom_html_exists,St. Olaf College,StOlafCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/StOlafCollege.html,PASS
+custom_html_exists,Amherst College,AmherstCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/AmherstCollege.html,PASS
+custom_html_exists,Bryn Mawr College,BrynMawrCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/BrynMawrCollege.html,PASS
+custom_html_exists,Wesleyan University,WesleyanUniversity.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/WesleyanUniversity.html,PASS
+custom_html_exists,Hobart William Smith Colleges,HobartWilliamSmithColleges.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/HobartWilliamSmithColleges.html,PASS
+custom_html_exists,Davidson College,DavidsonCollege.html,TRUE,/Users/hamzah/Desktop/LACN/LACN 2/lacn2026/docs/custom/DavidsonCollege.html,PASS
 stale_custom_html,docs/custom,none,TRUE,No stale custom HTML files found.,PASS
 custom_enrollment_value,Hope College,"3,368",TRUE,"Expected enrollment value 3,368 in custom HTML.",PASS
 custom_enrollment_value,Washington and Lee University,"1,898",TRUE,"Expected enrollment value 1,898 in custom HTML.",PASS
